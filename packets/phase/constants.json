@@ -1,0 +1,12 @@
+{
+  "constants": {
+    "digest": "7f7e17e1f59e131e41f3034401dbb93c70b03d6f71e48ee92839b67ac90d4d82",
+    "length": 7,
+    "period_bits": 390,
+    "probes": 648,
+    "start": 9,
+    "worst_ppb": 7944359
+  },
+  "script": "verify.py",
+  "script_sha256": "54fb11c3ddeef2bda773fd79c9bc25f7d60c279408c3666d0349ac3142997c5a"
+}

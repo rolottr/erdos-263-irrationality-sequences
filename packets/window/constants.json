@@ -1,0 +1,12 @@
+{
+  "constants": {
+    "band_checks": 168,
+    "gap_checks": 144,
+    "margin": "9/200",
+    "normalization_checks": 108,
+    "pair_checks": 252,
+    "tail_checks": 84
+  },
+  "script": "verify.py",
+  "script_sha256": "9f23269370eca98655c6f7af0d4a1db4542f85a287177d657ad97b02160b5c54"
+}

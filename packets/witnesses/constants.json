@@ -1,0 +1,24 @@
+{
+  "constants": {
+    "CRT_L5_EFF_BITS": "151",
+    "CRT_L5_MOD_BITS": "161",
+    "CRT_L5_TERM_RATIO": "1.00000",
+    "LINEAR_FAIL_MOD23": "22",
+    "LINEAR_LENGTH": "20",
+    "LINEAR_STEP5_RATIO": "0.00003231",
+    "NS1A_DEPTH": "12",
+    "NS1B_DEPTH": "11",
+    "NS1C_DEPTH": "10",
+    "NS1C_WITNESS_END_RATIO": "1.055669",
+    "NS1C_WITNESS_END_U": "12",
+    "NS1C_WITNESS_R1": "2718/48683",
+    "NS1D_DEPTH": "12",
+    "NS1E_DEPTH": "8",
+    "PY_SLICE_ADMISSIBLE": "1857",
+    "PY_SLICE_MAX_DEPTH": "6",
+    "PY_SLICE_SYLV_ENTRIES": "306",
+    "PY_SLICE_UMAX": "25"
+  },
+  "script": "verify.py",
+  "script_sha256": "de07f1b687342c839b7bbfb8a21e11a117399f243b3b070c07002c7f8aab5062"
+}

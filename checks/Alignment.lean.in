@@ -1,0 +1,39 @@
+import Jumps
+
+/- Definitions copied from Formal Conjectures, copyright 2025 The Formal
+Conjectures Authors, Apache-2.0. The examples below are local checks. -/
+open Filter
+open scoped Topology
+namespace Erdos263
+
+def IsIrrationalitySequence (a : ℕ → ℕ) : Prop :=
+  (∀ n : ℕ, a n > 0) ∧
+    StrictMono a ∧
+    (∀ b : ℕ → ℕ, (∀ n : ℕ, b n > 0) ∧
+      atTop.Tendsto (fun n : ℕ => (a n : ℝ) / (b n : ℝ)) (𝓝 1) →
+      Irrational (∑' n, 1 / (b n : ℝ)))
+
+def IsWeakIrrationalitySequence (a : ℕ → ℕ) : Prop :=
+  (∀ n : ℕ, a n > 0) ∧
+    Monotone a ∧
+    (∀ b : ℕ → ℕ, (∀ n : ℕ, b n > 0) ∧
+      atTop.Tendsto (fun n : ℕ => (a n : ℝ) / (b n : ℝ)) (𝓝 1) →
+      Irrational (∑' n, 1 / (b n : ℝ)))
+
+example : IsIrrationalitySequence (fun n : ℕ => 2 ^ 2 ^ n) ↔
+    ∀ b : ℕ → ℕ, (∀ n, 0 < b n) ∧
+      Tendsto (fun n => (A n : ℝ) / b n) atTop (𝓝 1) →
+      Irrational (∑' n, 1 / (b n : ℝ)) := by
+  constructor
+  · intro h
+    exact h.2.2
+  · intro h
+    exact ⟨fun n => by positivity, Amono, h⟩
+
+example (b : ℕ → ℕ) (h : (∀ n : ℕ, b n > 0) ∧
+    atTop.Tendsto (fun n : ℕ => ((2 ^ 2 ^ n : ℕ) : ℝ) / (b n : ℝ)) (𝓝 1))
+    (extra : ∀ ε : ℝ, 0 < ε → ∀ᶠ n in atTop, ∃ j < n, jump b n ≤ jump b j + ε) :
+    Irrational (∑' n, 1 / (b n : ℝ)) :=
+  irrational_of_small_records h.1 h.2 extra
+
+end Erdos263

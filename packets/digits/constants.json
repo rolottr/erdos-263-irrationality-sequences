@@ -1,0 +1,22 @@
+{
+  "constants": {
+    "kt1_dead_states": 11392,
+    "kt1_states": 23041,
+    "kt2_laws": 774,
+    "kt2_witness": "U=7 D=458755 D'=458762 U1=4 phases 3 vs 0",
+    "kt3_big_alive": "3508 1749 834 379 171 56 17 2 1 0",
+    "kt3_big_maxdepth": 9,
+    "kt3_big_starts": 7018,
+    "kt3_big_sylvester": 206,
+    "kt3_bits_lost_per_step_milli": 1064,
+    "kt3_coprime_permille": 577,
+    "kt3_small_alive": "3870 1882 793 274 79 17 9 2 0",
+    "kt3_small_maxdepth": 8,
+    "kt3_small_starts": 7741,
+    "kt3_small_sylvester": 643,
+    "kt4_cubic_min_ratio": 2,
+    "kt4_dyadic_max_ratio_milli": 631
+  },
+  "script": "verify.py",
+  "script_sha256": "ba59b16345a56c71a5a9f8617e597841429205f91e6048b38f06bc47fd3dc832"
+}
